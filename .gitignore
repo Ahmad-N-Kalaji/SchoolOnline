@@ -106,3 +106,7 @@ logs/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+#lab 0 additions
+.env
+node_modules/
