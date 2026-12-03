@@ -72,3 +72,6 @@ src/
     └── java/com/bootcamp/onlineschool/
         └── OnlineSchoolApplicationTests.java
 ```
+
+#Lecture Practice
+In this lecture we learned about git branching, merging and how to use github codespaces to collaborate on a project.
